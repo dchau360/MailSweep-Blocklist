@@ -1,0 +1,11 @@
+# MailSweep Community Blocklist
+# https://github.com/dchau360/MailSweep-Blocklist
+#
+# Format: one entry per line
+#   Exact email:   spammer@example.com
+#   Whole domain:  @spam-domain.com
+#
+# Lines starting with # are comments and are ignored.
+#
+# To add a known spam sender, open a Pull Request.
+# Please only add addresses that send unsolicited bulk email.
